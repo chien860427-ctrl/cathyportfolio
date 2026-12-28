@@ -403,6 +403,60 @@ body.en .about p{color:#2A3160}
 .cert-card::before{display:none}
 .cert-card::after{display:block;left:38px;top:18px;width:110px;height:34px;border-radius:50%;transform:rotate(-10deg);
   background:radial-gradient(ellipse at 45% 45%,rgba(255,255,255,.9) 0,rgba(255,255,255,.3) 50%,rgba(255,255,255,0) 75%);filter:blur(4px)}
+.tb-title{font-size:34px;font-weight:900;color:#141B4D;margin-bottom:8px}
+.tb-lead{font-size:16px;color:#4A5280;margin-bottom:14px}
+.tb-card{background:rgba(255,255,255,.78);border-radius:20px;padding:12px 28px;box-shadow:0 18px 44px rgba(27,42,140,.12)}
+.tb{width:100%;border-collapse:collapse;text-align:left;font-size:14.5px;line-height:1.6;color:#4A5280}
+.tb th{text-align:left;font-size:13px;color:#7A82B3;padding:10px 8px;border-bottom:2px solid #2B3CB8}
+.tb td{padding:15px 8px;border-bottom:1px solid #E3E6F7;vertical-align:top}
+.tb tr:last-child td{border-bottom:none}
+.tb td:first-child{font-weight:900;color:#141B4D}
+.tb-foot{font-size:12.5px;color:#5A6290;margin-top:14px}
+body.en .tb-title{font-size:27px}
+body.en .tb{font-size:13.5px}
+.star-tabs{grid-template-columns:repeat(6,1fr)}
+.sp.sp-tb{flex-direction:column;align-items:stretch;justify-content:center;gap:0;padding:18px 32px}
+.sp-tb h3{font-size:21px;color:#141B4D;margin-bottom:4px}
+.sp-tb .tb-lead{font-size:13.5px;margin-bottom:4px}
+.sp-tb .tb{font-size:13.5px;line-height:1.5}
+.sp-tb .tb th{padding:6px 8px}
+.sp-tb .tb td{padding:8px 8px}
+.sp-tb .tb-foot{font-size:11.5px;margin-top:8px}
+body.en .sp-tb h3{font-size:18px}
+body.en .sp-tb .tb{font-size:12.5px}
+.cs-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px 14px;margin-top:8px}
+.cs{background:#fff;border:1px solid #E3E6F7;border-left:4px solid #5B5CF0;border-radius:12px;padding:12px 16px}
+.cs b{display:block;font-size:16px;color:#141B4D}
+.cs p{font-size:13.5px;color:#4A5280;margin:3px 0 8px}
+.cs div{display:flex;flex-wrap:wrap;gap:6px}
+.cs i{font-style:normal;font-size:12px;color:#2B3CB8;background:#EEF1FF;border-radius:999px;padding:3px 10px}
+body.en .cs i{font-size:11px;padding:2px 8px}
+.fl{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);margin-top:56px;margin-bottom:40px;text-align:center}
+.fl li{position:relative;padding:0 8px}
+.fl li:not(:last-child)::after{content:"";position:absolute;top:27px;left:calc(50% + 36px);width:calc(100% - 72px);height:2px;background:#C5CBF2}
+.fl em{display:flex;align-items:center;justify-content:center;width:56px;height:56px;margin:0 auto;border-radius:50%;background:#2B3CB8;color:#fff;font-style:normal;font-size:20px;font-weight:900}
+.fl b{display:block;font-size:22px;color:#141B4D;margin:18px 0 14px}
+.fl span{display:block;font-size:15px;line-height:2.1;color:#4A5280}
+body.en .fl b{font-size:18px}
+body.en .fl span{font-size:13px}
+.sp.sp-cases{padding:12px 28px;justify-content:flex-start}
+.sp-cases h3{font-size:20px;line-height:1.3;margin-bottom:2px}
+.sp-cases .tb-lead{font-size:14px;color:#4A5280;margin-bottom:6px}
+.sp-cases .tb{font-size:17px;line-height:1.4;color:#27325A}
+.sp-cases .tb th{font-size:13.5px;color:#fff;background:#2B3CB8;border:none;padding:8px 14px}
+.sp-cases .tb td{padding:8px 14px;border:none;vertical-align:middle}
+.sp-cases .tb tbody tr:nth-child(even){background:#EDF0FD}
+.sp-cases .tb td:first-child{color:#2B3CB8}
+body.en .sp-cases .tb{font-size:13.5px}
+body.en .sp-cases .tb-lead{font-size:13px}
+.sp.sp-cases{padding:12px 32px}
+.sp-cases h3{font-size:25px;margin-bottom:6px}
+.sp-cases .tb-lead{font-size:17px;font-weight:400;line-height:1.5;color:#5A6290;margin-bottom:6px}
+.sp-cases .tb{font-size:18px}
+.sp-cases .tb th{color:#5A6290;background:none;border-bottom:2px solid #2B3CB8;font-size:14px}
+.sp-cases .tb td{padding:5px 14px;border-bottom:1px solid #DDE1F5}
+.sp-cases .tb tbody tr:nth-child(even){background:none}
+body.en .sp-cases .tb{font-size:14px}
 </style>
 </head>
 <body>
@@ -591,6 +645,8 @@ body.en .about p{color:#2A3160}
 <div class="stab" onclick="showStar(1)"><span>02</span><small>系統異常與 API 品質</small></div>
 <div class="stab" onclick="showStar(2)"><span>03</span><small>政府補助與營收</small></div>
 <div class="stab" onclick="showStar(3)"><span>04</span><small>行政效率與 AI 自動化</small></div>
+<div class="stab" onclick="showStar(4)"><span>05</span><small data-en="Enterprise Projects">企業導入案例</small></div>
+<div class="stab" onclick="showStar(5)"><span>06</span><small data-en="How I Work">工作方法</small></div>
 </div>
 <div class="star-panels">
 <div class="sp on">
@@ -632,6 +688,17 @@ body.en .about p{color:#2A3160}
 <div class="srw"><span class="lc r">R</span><p>團隊重複性行政工時減少 25%</p></div>
 </div>
 <div class="sp-stat"><div class="bigv">25<small>%</small><i>↓</i></div><div class="lb">重複性行政工時</div><div class="sub">RCA 檢查機制＋AI 自動化工具</div></div>
+</div>
+<div class="sp sp-tb sp-cases">
+<h3 data-en="From a standalone app to a step in enterprise workflows">從一個 App，變成企業流程裡的一段</h3>
+<p class="tb-lead" data-en="Clients need the software to plug into their own systems. The hard part is always integration, security and compliance.">客戶要的是軟體系統能接進自己的系統，每一案的難點都在整合、資安與法規</p>
+<table class="tb"><colgroup><col style="width:19%"><col style="width:27%"><col style="width:54%"></colgroup><thead><tr><th data-en="Client">客戶</th><th data-en="Use case">導入情境</th><th data-en="Integration focus">整合重點</th></tr></thead><tbody><tr><td data-en="Life insurer A">大型壽險公司 A</td><td data-en="Remote video insurance signing">遠距視訊投保簽署</td><td data-en="Video, ID recognition, Certificate signing">視訊、證件辨識、憑證加簽</td></tr><tr><td data-en="Life insurer B">大型壽險公司 B</td><td data-en="Remote application with face scan">遠距投保，刷臉帶入簽名</td><td data-en="Face recognition, In-app signing, Return &amp; deletion">人臉辨識、App 內嵌簽署、文件回傳與清除</td></tr><tr><td data-en="Domestic bank">國內銀行</td><td data-en="Fund subscription signing">基金申購文件簽署</td><td data-en="Templates, Pre-filled data, Certificate flow">範本、預填資料、憑證加簽流程規劃</td></tr><tr><td data-en="Large manufacturer">大型製造業</td><td data-en="Enterprise signing &amp; cloud certificates">企業文件簽署與雲端憑證</td><td data-en="AD login, OTP, Reassign signer">AD 登入、OTP 驗證、更換簽署人</td></tr><tr><td data-en="Korean software firm">韓國軟體公司</td><td data-en="e-Signature licensing">電子簽名技術授權</td><td data-en="License, Deliverables, SLA">授權合約、交付項目、服務水準協議</td></tr><tr><td data-en="Electronic toll operator">電子收費服務業</td><td data-en="In-store counter application signing">門市櫃檯申辦簽署</td><td data-en="System integration, Gov. system release, Security testing">系統串接、政府系統上版、資安檢測</td></tr><tr><td data-en="Hospital">醫院</td><td data-en="Surgical consent forms">手術同意書簽署</td><td data-en="Hospital system integration, real-time return and archiving, identity verification">院內系統串接、即時回傳歸檔、身分驗證</td></tr></tbody></table>
+</div>
+<div class="sp sp-tb">
+<h3 data-en="One method for grants, outsourced projects and enterprise rollouts">同一套做法，走過補助案、外包案與企業導入</h3>
+
+<ol class="fl"><li><em>1</em><b data-en="Proposal">提案</b><span data-en="RFP">RFP</span><span data-en="Proposal">計畫書</span><span data-en="Budget &amp; checkpoints">經費表與查核點</span><span data-en="Review &amp; responses">審查簡報與回覆</span></li><li><em>2</em><b data-en="Requirements">需求</b><span data-en="Interviews">訪談</span><span data-en="System analysis">系統分析</span><span data-en="Flows &amp; specs">流程與規格</span><span data-en="Scope">界定範圍</span></li><li><em>3</em><b data-en="Development">開發</b><span data-en="Tech discussion">技術討論</span><span data-en="Vendor integration">廠商介接</span><span data-en="Checkpoint tracking">查核點追進度</span></li><li><em>4</em><b data-en="Acceptance">驗收</b><span data-en="Test reports">測試報告</span><span data-en="Load &amp; security tests">壓測與資安檢測</span><span data-en="Acceptance criteria">對照驗收標準</span></li><li><em>5</em><b data-en="Maintenance">維運</b><span data-en="Maintenance contract">維護合約</span><span data-en="Change requests">變更申請單</span></li></ol>
+
 </div>
 </div>
 </div>
